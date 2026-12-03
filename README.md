@@ -25,6 +25,8 @@ O repositório funciona com o modelo **Local-First com Espelhamento por Junçõe
 - **`Toyota_para_desenvolvimento`** *(nome canônico: `toyota-para-desenvolvimento`)*: Consultoria que leva produtos (hardware, SaaS, MBSE) do protótipo ao mercado em 6 checkpoints, com cliente preparado, prevenção de erro e programação de tarefas da equipe.
 - **`poka-yoke-gestao`**: Refinamento de processos contra falhas relevantes, consolidado em Protocolo de execução com prevenção, detecção, resposta e recuperação proporcionais.
 - **`processos-previsiveis`**: Desenho de processos e tarefas compreensíveis, com Blueprint operacional ou especificação localizada, critérios de aceite, tolerâncias e passagens explícitas.
+- **`mentor-humano`**: Mentoria conversacional conduzida por postura, repertório de conceitos e estratégias (confiança no retorno, cansaço de fé, destilados, ativos em maturação, carro de boi, mapa errado, líder como gargalo), sem caderno de regras.
+- **`mentor-confiabilidade-organizacional`**: Checklist de verificação que confere uma mentoria, plano ou resposta contra os mesmos conceitos, com definições e base na literatura.
 - **`walkthrough-changelog-sync`**: Governança obrigatória de encerramento de tarefas com registro em `walkthrough.md` e sincronização no padrão *Keep a Changelog* em `CHANGELOG.md`.
 - **`xstate-eda-plug-and-play`**: Arquitetura de motores e conectores substituíveis com XState v5 e Event-Driven Architecture (EDA).
 

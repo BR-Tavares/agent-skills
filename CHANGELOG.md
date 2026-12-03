@@ -6,6 +6,8 @@ As alterações relevantes seguem o padrão Keep a Changelog.
 
 ### Added
 
+- Skill `mentor-humano`: mentoria conversacional por princípios, repertório de conceitos com base na literatura, estratégias, princípios de cuidado e caso ilustrativo.
+- Skill `mentor-confiabilidade-organizacional`: checklist de verificação com 26 conceitos de referência, 6 blocos de checagem e formato de relatório.
 - Implementação completa da **v1.0.0 do App de Missões (PWA no Firebase)** publicada em `https://tarefas-build.web.app` e no repositório dedicado `BR-Tavares/Tarefas-build` (`C:\Users\andre\Tarefas-build`), com Hosting, Authentication (Google), Cloud Firestore (`southamerica-east1`), `firestore.rules` testadas no Emulator e 6 Cloud Functions v2 de notificações push (FCM).
 - Documentação completa de operação, handoff e uso em `skills/Toyota_para_desenvolvimento/`: `HANDOFF_E_OPERACAO.md` (manual de operação, arquitetura, segurança, manutenção e status dos 14 critérios de aceite), `guia_uso_gestor.md` e `guia_uso_responsavel.md`.
 - Skill `Toyota_para_desenvolvimento` (`toyota-para-desenvolvimento`, consolidada a partir de `mentor-gestao-v2`): consultoria do protótipo ao mercado em 6 checkpoints com Seletor de Escopo, 12 referências completas em `references/` (`checkpoints.md`, `prevencao-de-erro.md`, `previsibilidade.md`, etc.) e templates `template_solicitacao_atividade.md` e `proposta_solicitacao_pesquisa_testes.md`.
